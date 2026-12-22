@@ -119,7 +119,7 @@ export default defineConfig({
           { text: '其他', link: '/topics/其他' },
         ],
       },
-      { text: '城轨周报', link: '/metro-weekly/城轨周报-2026-050' },
+      { text: '城轨周报', link: '/metro-weekly/城轨周报-2026-051' },
       // 独立静态页（public/ 产物）不在 VitePress 路由表内，必须用完整 URL 绕过 SPA 路由，否则点击 404
       { text: '类比修辞库', link: 'https://luowenpeng.com/analogy-collection.html' },
       { text: '法规对照', link: 'https://luowenpeng.com/metro-regulation-diff-2018-2026.html' },
@@ -241,6 +241,7 @@ export default defineConfig({
                 { text: '城轨周报·2026年第48期', link: '/metro-weekly/城轨周报-2026-048' },
                 { text: '城轨周报·2026年第49期', link: '/metro-weekly/城轨周报-2026-049' },
                 { text: '城轨周报·2026年第50期', link: '/metro-weekly/城轨周报-2026-050' },
+                { text: '城轨周报·2026年第51期', link: '/metro-weekly/城轨周报-2026-051' },
               ],
             },
           ],
