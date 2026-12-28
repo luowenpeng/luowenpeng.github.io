@@ -2685,4 +2685,81 @@ const analogies = [
       lang: "英文译",
       date: "2026-12-20"
     },
+
+    {
+      quote: "习惯因而是社会的巨大飞轮，是它最可宝贵的保守力量。\nHabit is thus the enormous fly-wheel of society, its most precious conservative agent.",
+      source: "威廉·詹姆斯（William James）《心理学原理》（The Principles of Psychology，1890，第一卷第四章「习惯」，第121页；Britannica 引语条目、Project Gutenberg 57628 原章文本与 quotations.pro 出处考订交叉确认）",
+      type: "治理管理",
+      concept: "以飞轮惯性写习惯对社会秩序的保守作用",
+      interpretation: "詹姆斯把习惯比作带动整台社会机器持续转动的巨大飞轮：它不让每一代人都从零开始谈判如何生活，而是把昨天的选择沉淀成今天不必再议的惯性。飞轮的妙处在于双重性——它既让渔夫熬过寒冬、矿工留在矿坑，使社会不至于每天瓦解，也把人钉死在早年选定的轨道上，并让既得者免于被嫉妒掀翻。所以这不是一句赞颂勤勉的格言，而是揭示秩序的成本：稳定靠重复来支付，改变因此远比看上去昂贵。",
+      alsoUse: "组织变革中解释「为什么明知该改却改不动」、制度设计与惯例沉淀的收益与代价、团队流程固化与路径依赖分析、社会规范与习俗的保守功能、个人习惯养成与打破旧惯性的阻力评估、产品设计中默认设置的巨大惯性",
+      lang: "英文译",
+      date: "2026-12-27"
+    },
+
+    {
+      quote: "哲学（即物理学）写在这本宏大之书里——我指的是宇宙——它始终敞开在我们眼前；但若不先学会读懂它的语言、辨认它的字符，便无法理解它。它是用数学的语言写成的，字符是三角形、圆形和其他几何图形；没有这些，人连一个字也读不懂，只能在黑暗的迷宫里徘徊。\nPhilosophy is written in this grand book—I mean the universe—which stands continually open to our gaze, but it cannot be understood unless one first learns to comprehend the language and interpret the characters in which it is written. It is written in the language of mathematics, and its characters are triangles, circles, and other geometrical figures, without which it is humanly impossible to understand a single word of it.",
+      source: "伽利略·伽利莱（Galileo Galilei）《试金者》（Il Saggiatore，1623，罗马初版；Stillman Drake 英译收入 Discoveries and Opinions of Galileo，1957，第237–238页；俄克拉荷马大学伽利略藏品展、人民日报客户端席南华院士《数学的意义》、中研院数学所《单摆运动》交叉确认）",
+      type: "自然宇宙",
+      concept: "把宇宙比作以数学为语言、几何为字母的敞开之书",
+      interpretation: "伽利略不是在说「自然像一本书」这种泛泛的修辞，而是给出了整套阅读规则：书一直摊开，没有隐藏页，难处不在自然不肯示人，而在读者不识其文字。三角形与圆形被指定为字母，等于把可测量、可重演的几何关系确立为理解的门槛；不懂这门语言的人并非看得少，而是「在黑暗的迷宫里徘徊」——需要改写的是解码方式，不是对象。这个比喻由此为近代科学定下调子：面对世界，先补语法，再谈解释。",
+      alsoUse: "科普与科学史写作中说明数学为何是自然科学的语言、数据素养与读图能力培训的立论、面对复杂系统时先找「记法与度量」而非急于下结论、跨学科沟通中强调掌握对方术语体系、反驳「凭直觉即可读懂世界」的反智倾向、教学中解释建模与几何化的意义",
+      lang: "英文译",
+      date: "2026-12-27"
+    },
+
+    {
+      quote: "蓬生麻中，不扶而直；白沙在涅，与之俱黑。",
+      source: "荀子《劝学》（战国；央视网《劝学》全文与通行教材本作「蓬生麻中，不扶而直；白沙在涅，与之俱黑」；《四库全书》唐杨倞注本仅存前句，王念孙《读书杂志·荀子弟一》据《洪范正义》《史记》褚少孙续《三王世家》考订汉唐旧本原有后二句；《大戴礼记·曾子制言上》作「蓬生麻中，不扶自直；白沙在泥，与之皆黑」）",
+      type: "教育学习",
+      concept: "以蓬草倚麻而直、白沙入泥而黑写环境对品性的塑形",
+      interpretation: "荀子连下两个方向相反的意象：蓬草本弯，夹在笔直的麻田里不用扶也直；白沙本洁，落进黑泥里便一起变黑。两句合起来堵死了「本性决定一切」与「环境万能」两种偷懒说法——材质确有差异，但呈现出来的样子取决于所置之中，所以紧接着才是「君子居必择乡，游必就士」。比喻的锋利处在于把看不见的浸染换成了看得见的颜色与形状：不必说教，站错了地方本身就在改你。",
+      alsoUse: "择校择业与圈层选择的论证、组织文化与新人融入机制设计、家庭教育与同伴影响分析、团队中警惕「坏环境把好人拖黑」的破窗效应、个人复盘时追问「是我不行还是所处场域在重塑我」、社区治理与公共空间对行为的塑造",
+      lang: "中文",
+      date: "2026-12-27"
+    },
+
+    {
+      quote: "流水不腐，户枢不蠹，动也。形气亦然。",
+      source: "吕不韦及其门客《吕氏春秋·尽数》（战国末年；原文一作「流水不腐，户枢不蝼，动也」；教育部语言文字信息管理司「文质彬彬·每日好词语」、中央纪委国家监委网站「史海拾贝」与《中国青年报》交叉确认，《子华子》《云笈七签》及毛泽东《论联合政府》均有承引）",
+      type: "人生哲理",
+      concept: "以流水与门轴因常动而不朽写运动维持生机",
+      interpretation: "《尽数》篇讲养生，却先摆出两件器物：死水发臭、门轴生蛀，毛病都不来自外敌，而来自「不动」。「动也」两个字把原因锁得极紧——防腐不是靠添加什么，而是靠不让自己凝住；随后「形气亦然」把物理事实转成人身与精神的通则。这个类比的高明在于把「活力」定义成一种过程而非一种状态：气血、思想、制度乃至关系，一旦停止交换，就会从内部坏掉，而且坏得无声无息。",
+      alsoUse: "个人持续学习与防止知识僵化、组织与制度的定期复盘和人员轮岗、思想批评与自我批评的必要性论证、产品与代码需要持续迭代而非「一次做完」、身心养生与运动习惯的古典依据、长期关系中保持沟通流动以避免积怨",
+      lang: "中文",
+      date: "2026-12-27"
+    },
+
+    {
+      quote: "造物主决意造出一个运动的永恒影像：他在整理天宇时，使这影像按数而动、永续不止，而永恒本身安于一；我们把这个影像称为时间。\nWherefore he resolved to have a moving image of eternity, and when he set in order the heaven, he made this image eternal but moving according to number, while eternity itself rests in unity; and this image we call time.",
+      source: "柏拉图《蒂迈欧篇》（Timaeus，37c–37d，约公元前360年；B. Jowett 1871 英译「a moving image of eternity」、R. Robin Waterfield 牛津大学出版社2008译本；华盛顿大学 S. M. Cohen 讲义、多伦多大学《Toronto Journal of Theology》与 Springer《The Old Tenseless Theory》引文交叉确认）",
+      type: "哲学思辨",
+      concept: "以「永恒的运动影像」界定时间的摹本地位",
+      interpretation: "柏拉图给时间下了一个不好懂却极漂亮的定义：时间不是永恒的对立面，而是永恒在可感世界里投下的、按数运行的动态副本。「影像」一词很关键——副本不可能与原物等同，却能凭「按数而动」分有原物的某种永续；日月与天体成了计数器的齿轮，于是昼夜年月才出现。它把「时间流逝」从一种损失感改写为一种模仿关系：变动的世界不是背离永恒，而是以运动的方式尽量逼近它。",
+      alsoUse: "时间哲学与形而上学课程的核心文本、谈「变化与恒常」关系时的古典坐标、科学模型中「用动态近似刻画不变规律」的哲学注解、艺术与仪式中「以可感形式摹写不可感价值」的论述、面对流逝感时重构「有限分有无限」的视角、理解古代宇宙论与历法何以绑定天象观测",
+      lang: "英文译",
+      date: "2026-12-27"
+    },
+
+    {
+      quote: "由此不可避免的推论是：这只表必定有过一位制造者——必定曾经在某时某地存在过一位或几位工匠，他们为它造出我们实际看到它所能胜任的用途，通晓它的构造并设计了它的用处。\nThe inference we think is inevitable, that the watch must have had a maker—that there must have existed, at some time and at some place or other, an artificer or artificers who formed it for the purpose which we find it actually to answer, who comprehended its construction, and designed its use.",
+      source: "威廉·佩利（William Paley）《自然神学》（Natural Theology，1802，第一章「论题的陈述」，第1–3页；《自然神学》1802 原文影印、Wikiquote 原文条目、LibreTexts 哲学读本、《光明日报》「一盘没有下完的棋」与牛津《盲表匠》索引交叉确认）",
+      type: "哲学思辨",
+      concept: "以荒原拾表与石头的对照写「复杂合目的性暗示设计者」",
+      interpretation: "佩利把一块石头和一只表并放在荒原上：踢到石头，说它「一直就在那儿」并不荒唐；捡到表却不行，因为齿轮、发条与指针彼此配合着指向报时这个目的，任一部分改了尺寸或次序，整台机器便失灵。类比的力量全在这个对照里——不是从「复杂」直接跳到「设计」，而是从「部件为某一用途协同配置」推出需要有理解该用途的制作者。后来达尔文用自然选择重构了这一步推断，但作为类比训练，它至今是检验「有序从何而来」最清晰的样板。",
+      alsoUse: "设计论证与进化论争辩史的教学案例、批判性思维中拆解「类比推理的适用边界」、产品与系统评审中从功能协同反推设计意图、识别「有目的的结构」与「偶然堆积」的判别练习、人工智能与生命起源讨论中的方法论对照、科普写作中演示如何把抽象论证写成可触摸的物件",
+      lang: "英文译",
+      date: "2026-12-27"
+    },
+
+    {
+      quote: "由技艺造出的那个伟大的利维坦，名为国家或城邦，不过是一个人造的人；它虽比自然人更高大强壮，却是为保护人而设，主权则是赋予全身生命与运动的人造灵魂。\nFor by art is created that great LEVIATHAN called a COMMONWEALTH, or STATE (in Latin, CIVITAS), which is but an artificial man, though of greater stature and strength than the natural, for whose protection and defence it was intended; and in which the sovereignty is an artificial soul, as giving life and motion to the whole body;",
+      source: "托马斯·霍布斯（Thomas Hobbes）《利维坦》（Leviathan，1651，导言；1651 年 EEBO 原刻扫描、Wikisource 原文、ETH 馆藏 PDF 与中国社会科学网「为什么法学院出诗人」所引商务印书馆中译交叉确认）",
+      type: "治理管理",
+      concept: "以人造人的身体结构写国家主权和各职能的分工",
+      interpretation: "霍布斯没有停留在「国家像巨人」这层吓人的比喻，而是把身体零件逐一映射到政治体：主权是灵魂，官员是关节，赏罚是神经，财富是体力，内乱是疾病，内战是死亡。这套映射暗含一个冷静的推论——国家不是天然长成的血缘共同体，而是人用契约造出来、按机械原理维持运转的装置；既然是造物，就可以讨论它的构造、故障与维修，而不必诉诸神圣性。也正因每一处都对应得严丝合缝，这个比喻成了政治哲学里最著名的「人造人」模型。",
+      alsoUse: "政治哲学与社会契约论的课程讲义、组织治理中把「决策层／执行层／奖惩机制」对应到有机体分工、理解主权与法治关系时的经典参照、机制设计中讨论「强制力为何是契约的前提」、系统架构文档里用身体隐喻解释各模块职责、分析组织病灶时区分「局部失调」与「内战式解体」",
+      lang: "英文译",
+      date: "2026-12-27"
+    },
 ];
